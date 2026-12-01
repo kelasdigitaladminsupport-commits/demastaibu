@@ -49,3 +49,23 @@ body { @apply bg-white text-slate-800 antialiased; }
   .brand-core { animation: none; }
   .top-progress-bar { animation-duration: 2.4s; }
 }
+
+/* ===== Tombol berteks warna-warni (RGB) pada isi berita: [button:rgb: Teks](https://alamat) ===== */
+@keyframes rgb-text {
+  0%   { color: #ff4d4d; }
+  17%  { color: #ffb020; }
+  33%  { color: #f5ff4d; }
+  50%  { color: #4dff88; }
+  67%  { color: #4dd2ff; }
+  83%  { color: #b07bff; }
+  100% { color: #ff4d4d; }
+}
+.btn-rgb {
+  color: #ff4d4d;
+  text-shadow: 0 0 8px currentColor;
+  animation: rgb-text 5s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn-rgb { animation: none; color: #fde68a; }      /* bila animasi dinonaktifkan di perangkat: warna tetap, kontras baik */
+}
+
